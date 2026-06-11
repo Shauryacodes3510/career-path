@@ -1,0 +1,6 @@
+{
+  "name": "Career GPS AI",
+  "description": "A mobile-first MVP designed to generate personalized AI career roadmaps, salary projections, 30-day action plans, and downloadable PDF reports for Indian students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
